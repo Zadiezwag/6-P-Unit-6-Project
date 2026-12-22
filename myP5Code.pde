@@ -12,7 +12,12 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
+//head
+fill(120,220,240)
+ellipse(220,250,390,250);
+ellipse(219,260,390,250);
 
+nostroke()
   
 
 }
